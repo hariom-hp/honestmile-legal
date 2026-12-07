@@ -11,6 +11,9 @@ Need help with HonestMile? Email **neosdevshelp@gmail.com** and we'll reply as s
 **Why didn't a drive get recorded?**
 Automatic trips are off until you turn on **Automatic detection** (on the Trips tab or in Settings › Tracking), and they need location set to **Always** (iPhone Settings › HonestMile › Location). Very short drives (under 0.5 km) are not saved automatically. You can always tap **Start Drive** on the Trips tab, or add a trip by hand with **+**.
 
+**How can I see when HonestMile used my location?**
+Open **Settings › Tracking › Detection activity**. Every wake-up, GPS check and drive is listed with its time, including while the app was closed. While GPS runs in the background, iPhone also shows the blue location indicator.
+
 **How do I mark trips as Business or Personal?**
 On the Trips tab, swipe a trip right for Business or left for Personal. To do it automatically, use **Settings › Auto-classify** to mark drives during your work hours as Business.
 
