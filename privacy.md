@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**HonestMile – Mileage Tracker** · Last updated: December 7, 2026
+**HonestMile – Mileage Tracker** · Last updated: December 8, 2026
 
 This policy explains what HonestMile ("the app", operated by **Hariom Paswan**, "we", "us") does with your information. In short: there is no account and no HonestMile server. Your trips are stored on your iPhone and backed up to your own private iCloud, and we never see them.
 
@@ -58,7 +58,7 @@ Only what you explicitly choose to share or back up:
 
 - Your data stays on your iPhone and in your private iCloud backup until you delete it.
 - Delete a single trip by opening it and tapping **Delete trip**.
-- Delete everything with **Settings › Data › Delete all data**. This also empties your iCloud backup and the Detection activity list.
+- Delete everything with **Settings › Data › Delete all data**. This also deletes your iCloud backup and empties the Detection activity list. If iCloud can’t be reached at that moment, the backup is deleted the next time HonestMile opens with iCloud available, before anything could be restored from it.
 - Uninstalling the app removes your trips from the iPhone, but the iCloud backup stays in your iCloud so you can get your trips back. To remove it, use **Delete all data** before uninstalling, or iPhone **Settings › your name › iCloud › Manage Account Storage › HonestMile**.
 - Because we never receive or store your data on any server, there is nothing stored by us to delete. You can still email us with any privacy question.
 
