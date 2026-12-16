@@ -86,4 +86,4 @@ If any part of these Terms cannot be enforced, the rest stays in effect. These T
 
 Developer: **Hariom Paswan**  
 Support email: **neosdevshelp@gmail.com**  
-Support page: [https://hariom-hp.github.io/fairmile-legal/support](https://hariom-hp.github.io/fairmile-legal/support)
+Support page: [https://hariom-hp.github.io/honestmile-legal/support](https://hariom-hp.github.io/honestmile-legal/support)

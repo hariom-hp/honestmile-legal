@@ -43,5 +43,5 @@ Open the Pro screen and tap **Restore purchase**, while signed in with the same 
 
 ### Legal
 
-- Privacy Policy: https://hariom-hp.github.io/fairmile-legal/privacy
-- Terms of Use: https://hariom-hp.github.io/fairmile-legal/terms
+- Privacy Policy: https://hariom-hp.github.io/honestmile-legal/privacy
+- Terms of Use: https://hariom-hp.github.io/honestmile-legal/terms
